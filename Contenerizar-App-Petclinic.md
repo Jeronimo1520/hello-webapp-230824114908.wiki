@@ -4,7 +4,7 @@ Para poder contenerizar la aplicación hay unos requisitos previos, debes tener 
 Para descargar el contenedor debes ir al apartado general del repositorio [Click aquí para ir al apartado inicial](https://github.com/Jeronimo1520/hello-webapp-230824114908), luego, al lado derecho en el apartado que dice packages, e ingresar en petclinic-ghcr.
 ![image](https://github.com/Jeronimo1520/hello-webapp-230824114908/assets/81493031/09cc1466-0dd7-4e2f-9ccd-aa0642b60214)
 
-Una vez allí podrás ver en tu pantalla un comando de docker: `docker pull ghcr.io/jeronimo1520/petclinic-ghcr:latest`, luego debes abrir una Terminal, puedes hacerlo con `Windows + r`, te aparecerá una pantalla al lado inferior izquierda, das click en Ok y se te abrirá la terminal. Copia y pega el comando de docker allí, lo que esto hará será traer a tu entorno local de Docker la imagen de la aplicación de petclinic con el nombre `ghcr.io/jeronimo1520/petclinic-ghcr:latest`.
+Una vez allí podrás ver en tu pantalla un comando de docker: `docker pull ghcr.io/jeronimo1520/petclinic-ghcr:numero_de_version`, luego debes abrir una Terminal, puedes hacerlo con `Windows + r`, te aparecerá una pantalla al lado inferior izquierda, das click en Ok y se te abrirá la terminal. Copia y pega el comando de docker allí, lo que esto hará será traer a tu entorno local de Docker la imagen de la aplicación de petclinic con el nombre `ghcr.io/jeronimo1520/petclinic-ghcr:latest`.
 
 En el apartado Images del Docker Desktop lo podrás visualizar:
 
